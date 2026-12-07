@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520">
+  <title>Стопка книг и карандаш, от которых вверх ведёт лестница</title>
+  <style>
+    .rise { transform-box: fill-box; transform-origin: center; animation: rise .7s ease both; }
+    .d1 { animation-delay: .05s; }
+    .d2 { animation-delay: .16s; }
+    .d3 { animation-delay: .28s; }
+    .d4 { animation-delay: .4s; }
+    .draw { stroke-dasharray: 920; stroke-dashoffset: 920; animation: draw 1.35s ease forwards .35s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .rise, .draw { animation: none; opacity: 1; stroke-dashoffset: 0; }
+    }
+  </style>
+  <rect width="640" height="520" rx="28" fill="#FFFAF1"/>
+  <g opacity=".28" stroke="#2437B0" stroke-width="1">
+    <path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M0 240H640M0 280H640M0 320H640M0 360H640M0 400H640M0 440H640M0 480H640"/>
+    <path d="M40 0V520M80 0V520M120 0V520M160 0V520M200 0V520M240 0V520M280 0V520M320 0V520M360 0V520M400 0V520M440 0V520M480 0V520M520 0V520M560 0V520M600 0V520"/>
+  </g>
+  <ellipse cx="196" cy="468" rx="128" ry="12" fill="#1B2140" opacity=".08"/>
+  <g class="rise d1">
+    <rect x="62" y="408" width="250" height="46" rx="7" fill="#2437B0"/>
+    <rect x="74" y="418" width="226" height="8" rx="2" fill="#FFF7E8" opacity=".85"/>
+    <rect x="74" y="432" width="160" height="5" rx="2" fill="#D6F25C"/>
+  </g>
+  <g class="rise d2">
+    <rect x="78" y="356" width="228" height="46" rx="7" fill="#E85D4C"/>
+    <rect x="90" y="368" width="204" height="7" rx="2" fill="#FFF7E8" opacity=".8"/>
+    <rect x="90" y="382" width="120" height="5" rx="2" fill="#FFE15A"/>
+  </g>
+  <g class="rise d3">
+    <rect x="58" y="302" width="262" height="50" rx="7" fill="#1B2140"/>
+    <rect x="74" y="316" width="150" height="22" rx="4" fill="#D6F25C"/>
+    <path d="M86 327h90" stroke="#1B2140" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g class="rise d4" fill="none" stroke-linecap="round">
+    <path d="M268 318 L430 156" stroke="#FFE15A" stroke-width="20"/>
+    <path d="M414 172 L456 130" stroke="#F3D7A1" stroke-width="20"/>
+    <path d="M446 140 L478 108" stroke="#1B2140" stroke-width="8"/>
+    <path d="M262 330 L236 356" stroke="#E85D4C" stroke-width="20"/>
+    <path d="M286 292 L312 266" stroke="#2437B0" stroke-width="7"/>
+  </g>
+  <path class="draw" d="M250 430 H330 V368 H410 V304 H486 V240 H548 V176 H600" fill="none" stroke="#2437B0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g class="rise" style="animation-delay:.95s">
+    <path d="M600 176 V108" stroke="#1B2140" stroke-width="4" stroke-linecap="round"/>
+    <path d="M600 108 h52 l-14 16 14 16 H600 z" fill="#D6F25C" stroke="#1B2140" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>

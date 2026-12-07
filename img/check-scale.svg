@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <title>Шкала чек-листа образовательной организации</title>
+  <rect width="880" height="220" rx="24" fill="#FFFAF1"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="40" y="48" width="250" height="64" rx="14" fill="#9E2E26"/>
+    <rect x="306" y="48" width="268" height="64" rx="14" fill="#FFE15A"/>
+    <rect x="590" y="48" width="250" height="64" rx="14" fill="#D6F25C"/>
+    <text x="165" y="88" text-anchor="middle" fill="#FFF7E8" font-size="28" font-weight="700">0–3</text>
+    <text x="440" y="88" text-anchor="middle" fill="#1B2140" font-size="28" font-weight="700">4–7</text>
+    <text x="715" y="88" text-anchor="middle" fill="#1B2140" font-size="28" font-weight="700">8–10</text>
+    <text x="165" y="150" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">Лучше воздержаться</text>
+    <text x="440" y="150" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">Нужна проверка</text>
+    <text x="715" y="150" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">Признаков много</text>
+    <text x="440" y="190" text-anchor="middle" fill="#3A4266" font-size="15">Считаются ответы «Да». Результат — ориентир, а не гарантия.</text>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
+  <title>От кружка до диплома: шесть этапов</title>
+  <rect width="960" height="280" rx="24" fill="#FFFAF1"/>
+  <line x1="70" y1="74" x2="890" y2="74" stroke="#2437B0" stroke-width="4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g>
+      <circle cx="80" cy="74" r="22" fill="#2437B0"/>
+      <text x="80" y="80" fill="#FFF7E8" font-size="16" font-weight="700">1</text>
+      <text x="80" y="128" fill="#1B2140" font-size="15" font-weight="700">Дошкольный</text>
+      <text x="80" y="148" fill="#1B2140" font-size="15" font-weight="700">возраст</text>
+      <text x="80" y="176" fill="#3A4266" font-size="13">Игра и подготовка</text>
+      <text x="80" y="194" fill="#3A4266" font-size="13">к школе</text>
+    </g>
+    <g>
+      <circle cx="246" cy="74" r="22" fill="#9E2E26"/>
+      <text x="246" y="80" fill="#FFF7E8" font-size="16" font-weight="700">2</text>
+      <text x="246" y="128" fill="#1B2140" font-size="15" font-weight="700">Начальная</text>
+      <text x="246" y="148" fill="#1B2140" font-size="15" font-weight="700">школа</text>
+      <text x="246" y="176" fill="#3A4266" font-size="13">Первое</text>
+      <text x="246" y="194" fill="#3A4266" font-size="13">направление</text>
+    </g>
+    <g>
+      <circle cx="412" cy="74" r="22" fill="#D6F25C" stroke="#1B2140" stroke-width="2"/>
+      <text x="412" y="80" fill="#1B2140" font-size="16" font-weight="700">3</text>
+      <text x="412" y="128" fill="#1B2140" font-size="15" font-weight="700">Основная</text>
+      <text x="412" y="148" fill="#1B2140" font-size="15" font-weight="700">школа</text>
+      <text x="412" y="176" fill="#3A4266" font-size="13">ОГЭ и первые</text>
+      <text x="412" y="194" fill="#3A4266" font-size="13">проекты</text>
+    </g>
+    <g>
+      <circle cx="578" cy="74" r="22" fill="#FFE15A" stroke="#1B2140" stroke-width="2"/>
+      <text x="578" y="80" fill="#1B2140" font-size="16" font-weight="700">4</text>
+      <text x="578" y="128" fill="#1B2140" font-size="15" font-weight="700">Старшая</text>
+      <text x="578" y="148" fill="#1B2140" font-size="15" font-weight="700">школа</text>
+      <text x="578" y="176" fill="#3A4266" font-size="13">ЕГЭ и выбор</text>
+      <text x="578" y="194" fill="#3A4266" font-size="13">вуза</text>
+    </g>
+    <g>
+      <circle cx="744" cy="74" r="22" fill="#2437B0"/>
+      <text x="744" y="80" fill="#FFF7E8" font-size="16" font-weight="700">5</text>
+      <text x="744" y="128" fill="#1B2140" font-size="15" font-weight="700">Колледж</text>
+      <text x="744" y="148" fill="#1B2140" font-size="15" font-weight="700">или вуз</text>
+      <text x="744" y="176" fill="#3A4266" font-size="13">Учёба</text>
+      <text x="744" y="194" fill="#3A4266" font-size="13">и практика</text>
+    </g>
+    <g>
+      <circle cx="880" cy="74" r="22" fill="#9E2E26"/>
+      <text x="880" y="80" fill="#FFF7E8" font-size="16" font-weight="700">6</text>
+      <text x="880" y="128" fill="#1B2140" font-size="15" font-weight="700">Выпускная</text>
+      <text x="880" y="148" fill="#1B2140" font-size="15" font-weight="700">работа</text>
+      <text x="880" y="176" fill="#3A4266" font-size="13">Диплом</text>
+      <text x="880" y="194" fill="#3A4266" font-size="13">и защита</text>
+    </g>
+  </g>
+</svg>

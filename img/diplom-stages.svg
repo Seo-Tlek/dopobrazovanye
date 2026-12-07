@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860">
+  <title>Схема этапов диплома</title>
+  <rect width="720" height="860" rx="24" fill="#FFFAF1"/>
+  <line x1="78" y1="58" x2="78" y2="800" stroke="#2437B0" stroke-width="4"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#1B2140">
+    <g><circle cx="78" cy="58" r="20" fill="#2437B0"/><text x="78" y="65" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">1</text><text x="116" y="66" font-weight="700">Тема и научный руководитель</text></g>
+    <g><circle cx="78" cy="140" r="20" fill="#9E2E26"/><text x="78" y="147" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">2</text><text x="116" y="148" font-weight="700">План и задание</text></g>
+    <g><circle cx="78" cy="222" r="20" fill="#D6F25C" stroke="#1B2140" stroke-width="2"/><text x="78" y="229" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">3</text><text x="116" y="230" font-weight="700">Литература и источники</text></g>
+    <g><circle cx="78" cy="304" r="20" fill="#FFE15A" stroke="#1B2140" stroke-width="2"/><text x="78" y="311" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">4</text><text x="116" y="312" font-weight="700">Теоретическая глава</text></g>
+    <g><circle cx="78" cy="386" r="20" fill="#2437B0"/><text x="78" y="393" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">5</text><text x="116" y="394" font-weight="700">Методика и данные</text></g>
+    <g><circle cx="78" cy="468" r="20" fill="#9E2E26"/><text x="78" y="475" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">6</text><text x="116" y="476" font-weight="700">Практическая часть</text></g>
+    <g><circle cx="78" cy="550" r="20" fill="#D6F25C" stroke="#1B2140" stroke-width="2"/><text x="78" y="557" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">7</text><text x="116" y="558" font-weight="700">Введение, заключение, выводы</text></g>
+    <g><circle cx="78" cy="632" r="20" fill="#FFE15A" stroke="#1B2140" stroke-width="2"/><text x="78" y="639" text-anchor="middle" fill="#1B2140" font-size="16" font-weight="700">8</text><text x="116" y="640" font-weight="700">Оформление и список литературы</text></g>
+    <g><circle cx="78" cy="714" r="20" fill="#2437B0"/><text x="78" y="721" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">9</text><text x="116" y="722" font-weight="700">Проверка на заимствования</text></g>
+    <g><circle cx="78" cy="796" r="20" fill="#9E2E26"/><text x="78" y="803" text-anchor="middle" fill="#FFF7E8" font-size="16" font-weight="700">10</text><text x="116" y="804" font-weight="700">Доклад, презентация, защита</text></g>
+  </g>
+</svg>
